@@ -1,0 +1,2 @@
+I have experience in Python, Machine Learning, SQL, and data analysis.
+I have built ML models using scikit-learn.
